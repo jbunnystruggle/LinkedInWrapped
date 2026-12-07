@@ -1,0 +1,234 @@
+{
+  "firstName": "Alex",
+  "year": 2026,
+  "tz": "America/New_York",
+  "analytics": {
+    "top": [
+      {
+        "post": "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7502753748222786203",
+        "title": "We tested checkout with a screen reader and found a lot to fix.",
+        "impressions": "9,412",
+        "engagements": "131"
+      },
+      {
+        "post": "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7510353378283604129",
+        "title": "A design system is a product, not a sticker sheet.",
+        "impressions": "3,208"
+      },
+      {
+        "post": "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7424858958856584146",
+        "title": "My side project's users are mostly my plants.",
+        "impressions": "1,977"
+      }
+    ],
+    "nextDayFollowers": "34",
+    "bestDay": true,
+    "reached": "21,350",
+    "outsidePct": "64",
+    "followers": "2,140",
+    "followersPrior": "1,610",
+    "growthPct": ""
+  },
+  "job": {
+    "applied": "22",
+    "interviewed": "9",
+    "interviews": "17",
+    "finals": "3",
+    "walkedAway": "1",
+    "detail": "including a take-home exercise"
+  },
+  "shipped": [
+    "a design system",
+    "a plant-watering app",
+    "a pottery glaze calculator"
+  ],
+  "substack": {
+    "articles": "9",
+    "month": "April",
+    "monthArticles": "2",
+    "monthViews": "640",
+    "top": [
+      {
+        "title": "Your Design System Needs a Roadmap",
+        "views": "512"
+      },
+      {
+        "title": "Keyboard-Only Fridays",
+        "views": "388"
+      },
+      {
+        "title": "Mentoring Without a Title",
+        "views": "201"
+      }
+    ],
+    "topics": "design systems, accessibility, mentoring",
+    "url": "alexmoreno-sample.substack.com"
+  },
+  "topics": [
+    {
+      "name": "Design systems",
+      "keywords": [
+        "design system",
+        "design systems",
+        "component"
+      ]
+    },
+    {
+      "name": "Accessibility",
+      "keywords": [
+        "accessibility",
+        "screen reader",
+        "contrast",
+        "keyboard"
+      ]
+    },
+    {
+      "name": "Mentoring",
+      "keywords": [
+        "mentoring",
+        "junior designers",
+        "breaking into"
+      ]
+    },
+    {
+      "name": "Remote teams",
+      "keywords": [
+        "remote",
+        "async"
+      ]
+    },
+    {
+      "name": "Side projects",
+      "keywords": [
+        "side project"
+      ]
+    }
+  ],
+  "inbox": {},
+  "pushback": null,
+  "pushbackCount": "",
+  "desk": {
+    "time": "9 AM",
+    "place": "Desk",
+    "objects": [
+      {
+        "icon": "coffee",
+        "object": "Coffee",
+        "stat": "posts.peak",
+        "fact": "",
+        "because": "first draft before the first meeting"
+      },
+      {
+        "icon": "laptop",
+        "object": "A component library",
+        "stat": "topic:Design systems",
+        "fact": "",
+        "because": ""
+      },
+      {
+        "icon": "headphones",
+        "object": "A screen reader, on",
+        "stat": "topic:Accessibility",
+        "fact": "",
+        "because": ""
+      },
+      {
+        "icon": "envelope",
+        "object": "Recruiter message",
+        "stat": "inbox.count",
+        "fact": "",
+        "because": "reading every one"
+      },
+      {
+        "icon": "cat",
+        "object": "A cat on the keyboard",
+        "stat": "",
+        "fact": "the cat has seniority",
+        "because": ""
+      }
+    ]
+  },
+  "range": {
+    "roles": [
+      {
+        "name": "Systems nerd",
+        "stat": "topic:Design systems"
+      },
+      {
+        "name": "Skeptic",
+        "stat": "pushback"
+      },
+      {
+        "name": "Mentor",
+        "stat": "topic:Mentoring"
+      },
+      {
+        "name": "Hype squad",
+        "stat": "react:PRAISE"
+      }
+    ]
+  },
+  "alter": {
+    "skills": [
+      "Beekeeping",
+      "Maritime Law",
+      "Forklift Operation"
+    ],
+    "interests": [
+      "Competitive Yodeling",
+      "Yacht Racing"
+    ],
+    "also": [
+      "Small Business Owner",
+      "Luxury Car Intenders"
+    ]
+  },
+  "labels": null,
+  "ratings": {
+    "topics": null,
+    "nameCategory": false,
+    "matches": null
+  },
+  "copy": {
+    "cover": {
+      "tagline": "Let's get into it."
+    },
+    "posts": {
+      "punchline": "Fewer posts, more shipping.",
+      "listIntro": "In 2026 I shipped:"
+    },
+    "topics": {
+      "weekendLine": "Weekends were for the plants."
+    },
+    "topPosts": {
+      "t3line": "The plants thank you.",
+      "t2line": "Sticker sheets everywhere, shaking."
+    },
+    "topPost": {
+      "punchline": "You care about checkout.\nSo do I."
+    },
+    "reach": {
+      "aside": "Hi, new people."
+    },
+    "range": {
+      "closing": "Range, not chaos."
+    },
+    "inbox": {
+      "rangeLine": "from a design lead at a climate startup to a principal role in fintech.",
+      "punchline": "Still a designer. Still reading every one."
+    },
+    "jobSearch": {
+      "closing": "Still interviewing the interviewers."
+    },
+    "alterEgo": {
+      "punchline": "Accurate, if you squint."
+    },
+    "labels": {
+      "labelsPunch": "Guilty on both counts.",
+      "ratingsPunch": "Framing this one."
+    },
+    "substack": {
+      "ask": "New issue every other Tuesday."
+    }
+  }
+}
