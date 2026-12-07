@@ -1,0 +1,15 @@
+{
+  "name": "Sample_LinkedInDataExport_12-31-2026",
+  "files": [
+    "Ad_Targeting.csv",
+    "Comments.csv",
+    "Connections.csv",
+    "Inferences_about_you.csv",
+    "Inferred Credibility Scores.csv",
+    "Profile.csv",
+    "Reactions.csv",
+    "Shares.csv",
+    "Topical_profile_inferences_alpha.csv",
+    "messages.csv"
+  ]
+}

@@ -1,0 +1,13 @@
+# Never commit real LinkedIn exports, analytics, or generated decks.
+*.zip
+*.pdf
+*.xlsx
+*.xls
+Complete_LinkedInDataExport*/
+Basic_LinkedInDataExport*/
+*.csv
+!sample/*.csv
+linkedin-wrapped-*.json
+.DS_Store
+node_modules/
+_site/

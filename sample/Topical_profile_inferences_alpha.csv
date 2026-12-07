@@ -1,0 +1,7 @@
+ScoreType,Topic,Value,Type
+Profile index,All,3,Low certainty / 1-4 (integer)
+Knowledge,Design Systems,High match,Low certainty / Medium match / High match
+Knowledge,Accessibility,High match,Low certainty / Medium match / High match
+Knowledge,Puppetry,High match,Low certainty / Medium match / High match
+Knowledge,Cartography,Medium match,Low certainty / Medium match / High match
+Knowledge,Metaverse Strategy,Low certainty,Low certainty / Medium match / High match

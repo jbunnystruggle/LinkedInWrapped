@@ -1,0 +1,20 @@
+ScoreType,Topic,Category,Range,2026-11-02,2026-08-03,2026-05-04,2026-02-02
+Notability,,Notability,0-5 (integer),2,2,,1
+Knowledge,Accessibility,Role and scope,1-4 (integer),3,2,,2
+Knowledge,Accessibility,Tenure and experience,1-4 (integer),2,1,,1
+Knowledge,Accessibility,Content and output,1-4 (integer),4,3,,3
+Knowledge,Accessibility,Education and credentials,1-4 (integer),3,2,,2
+Knowledge,Accessibility,Validation and influence,1-4 (integer),3,2,,2
+Knowledge,Accessibility,Topic normalized score,"1-4 (continuous, 2 decimals)",3.00,,,
+Knowledge,Design Systems,Role and scope,1-4 (integer),3,2,,2
+Knowledge,Design Systems,Tenure and experience,1-4 (integer),3,2,,2
+Knowledge,Design Systems,Content and output,1-4 (integer),4,3,,3
+Knowledge,Design Systems,Education and credentials,1-4 (integer),2,1,,1
+Knowledge,Design Systems,Validation and influence,1-4 (integer),3,2,,2
+Knowledge,Design Systems,Topic normalized score,"1-4 (continuous, 2 decimals)",3.00,,,
+Knowledge,Bread Baking,Role and scope,1-4 (integer),3,2,,2
+Knowledge,Bread Baking,Tenure and experience,1-4 (integer),3,2,,2
+Knowledge,Bread Baking,Content and output,1-4 (integer),3,2,,2
+Knowledge,Bread Baking,Education and credentials,1-4 (integer),3,2,,2
+Knowledge,Bread Baking,Validation and influence,1-4 (integer),2,1,,1
+Knowledge,Bread Baking,Topic normalized score,"1-4 (continuous, 2 decimals)",2.80,,,
